@@ -104,7 +104,7 @@ I work where **machine learning meets biology**, building models that help make 
 
 ---
 
-### `Currently`
+### `Currently I am`
 
 ```text
 > Working on  :  Virtual Cell & computational synthetic biology
