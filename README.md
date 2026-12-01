@@ -7,7 +7,6 @@
         </a>
       </td>
       <td align="center" valign="middle">
-        <img src="./assets/neo-fetch.svg" alt="Anchit Neofetch Info" height="330" />
       </td>
     </tr>
   </table>
