@@ -6,8 +6,8 @@
           <img src="./assets/my.png" alt="Anchit Das" height="330" />
         </a>
       </td>
-      <img src="./assets/neo-fetch.png" alt="Anchit Das" height="330" />
       <td align="center" valign="middle">
+              <img src="./assets/neo-fetch.png" alt="Anchit Das" height="330" />
       </td>
     </tr>
   </table>
