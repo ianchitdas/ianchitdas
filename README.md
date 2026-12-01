@@ -7,7 +7,7 @@
         </a>
       </td>
       <td align="center" valign="middle">
-              <img src="./assets/neo-fetch.png" alt="Anchit Das" height="330" />
+              <img src="./assets/neo-fetch.svg" alt="Anchit Das" height="330" />
       </td>
     </tr>
   </table>
