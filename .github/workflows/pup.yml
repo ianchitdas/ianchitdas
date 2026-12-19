@@ -1,22 +1,24 @@
-name: Pixel Pup
+name: GitHub Profile
 on:
   push:
     paths:
-      - '.github/dog.py'
+      - 'assets/avatar.png'
+      - '.github/profile.py'
       - '.github/workflows/pup.yml'
       - 'README.md'
+      - 'assets/profile.gif'
   workflow_dispatch:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 * * * *'
 permissions:
   contents: write
 concurrency:
-  group: profile-pup
+  group: profile-card
   cancel-in-progress: false
 jobs:
   render:
     if: github.ref_name == github.event.repository.default_branch
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
@@ -27,12 +29,12 @@ jobs:
       - name: Read public activity and animate
         env:
           GH_TOKEN: ${{ github.token }}
-        run: /usr/bin/python3 .github/dog.py
+        run: /usr/bin/python3 .github/profile.py
       - name: Save changed card
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/pup.gif
+          git add assets/profile.gif
           git diff --cached --quiet && exit 0
-          git commit -m "Update Pixel Pup activity"
+          git commit -m "Update GitHub Profile activity"
           git push
