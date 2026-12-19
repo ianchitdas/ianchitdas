@@ -2,7 +2,7 @@
 
 ### About me
 
-I'm Anchit Das, a developer from Assam, India. I build AI tools in public and share early demos, bugs, and fixes along the way.
+I'm Anchit Das, a developer from  India. I build AI tools in public and share early demos, bugs, and fixes along the way.
 
 ### Top projects
 
