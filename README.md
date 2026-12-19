@@ -1,21 +1,20 @@
 [![Anchit Das · I build AI agents · GitHub contributions, streak, account age and public repositories](./assets/profile.gif)](https://github.com/ianchitdas/ianchitdas/actions/workflows/pup.yml)
 
-**shipped lately:** [Ollama Taskmaster](https://github.com/ianchitdas/Ollama-Taskmaster) and [Chat-LLM](https://github.com/ianchitdas/Chat-LLM). now building [my first AI agent](https://github.com/ianchitdas/My-First-AI-Agent) in public.
+### About me
 
-**say hi** on [X](https://x.com/itsanchitd) or [email](mailto:anchitworks@gmail.com)
+I'm Anchit Das, a developer from Assam, India. I build AI tools in public and share early demos, bugs, and fixes along the way.
 
-<details>
-<summary>about me · top projects · skills</summary>
+### Top projects
 
-I'm Anchit Das, a developer from Assam, India. I share early demos and the bugs I run into while building AI tools.
+| Project | What I built | Status |
+| :--- | :--- | :--- |
+| [**Ollama Taskmaster**](https://github.com/ianchitdas/Ollama-Taskmaster) | A task planner that runs AI models locally with Ollama. | `Shipped` |
 
-**Top projects**
 
-- [Ollama Taskmaster](https://github.com/ianchitdas/Ollama-Taskmaster) — an AI task planner that runs locally.
-- [Chat-LLM](https://github.com/ianchitdas/Chat-LLM) — one chat app for iOS, Android, and the web.
-- Tiny LLM — a language model I built from scratch to learn how text generation works.
+### Skills
 
-**Skills** · Python · PyTorch · Ollama · TypeScript · React Native · Flask · Docker
+![Python](https://img.shields.io/badge/Python-101D34?style=flat-square&logo=python&logoColor=FFD455) ![PyTorch](https://img.shields.io/badge/PyTorch-101D34?style=flat-square&logo=pytorch&logoColor=FF674D) ![Ollama](https://img.shields.io/badge/Ollama-101D34?style=flat-square&logo=ollama&logoColor=FFFFFF) ![TypeScript](https://img.shields.io/badge/TypeScript-101D34?style=flat-square&logo=typescript&logoColor=57ABFF) ![React Native](https://img.shields.io/badge/React%20Native-101D34?style=flat-square&logo=react&logoColor=61DAFB) ![Flask](https://img.shields.io/badge/Flask-101D34?style=flat-square&logo=flask&logoColor=FFFFFF) ![Docker](https://img.shields.io/badge/Docker-101D34?style=flat-square&logo=docker&logoColor=48ABFF)
 
-</details>
+### Say hi
 
+[![Follow on X](https://img.shields.io/badge/Follow%20on%20X-101D34?style=flat-square&logo=x&logoColor=FFFFFF)](https://x.com/itsanchitd) [![Email me](https://img.shields.io/badge/Email%20me-101D34?style=flat-square&logo=gmail&logoColor=FF766B)](mailto:anchitworks@gmail.com)
