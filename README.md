@@ -17,5 +17,5 @@ I'm Anchit Das, a developer from  India. I build AI tools in public and share ea
 
 ### Say hi
 
-[![Follow on X](https://img.shields.io/badge/Follow%20on%20X-101D34?style=flat-square&logo=x&logoColor=FFFFFF)](https://x.com/itsanchitd) [![Follow on X](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo)](https://linkedin.com/in/itsanchitdas) 
+[![Follow on X](https://img.shields.io/badge/Follow%20on%20X-101D34?style=flat-square&logo=x&logoColor=FFFFFF)](https://x.com/itsanchitd) [![Connect on Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo)](https://linkedin.com/in/itsanchitdas) 
 
