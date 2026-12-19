@@ -8,7 +8,7 @@ I'm Anchit Das, a developer from  India. I build AI tools in public and share ea
 
 | Project | What I built | Status | Link |
 | :--- | :--- | :--- | :--- |
-| [Ollama Taskmaster | A task planner that runs AI models locally with Ollama. | `Shipped` | https://github.com/ianchitdas/Ollama-Taskmaster |
+| Ollama Taskmaster | A task planner that runs AI models locally with Ollama. | `Shipped` | https://github.com/ianchitdas/Ollama-Taskmaster |
 
 
 ### Skills
