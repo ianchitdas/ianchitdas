@@ -1,5 +1,3 @@
-[![Anchit Das · I build AI agents · GitHub contributions, streak, account age and public repositories](./assets/profile.gif)](https://github.com/ianchitdas/ianchitdas/actions/workflows/pup.yml)
-
 ### About me
 
 I'm Anchit Das, a developer from  India. I build AI tools in public and share early demos, bugs, and fixes along the way.
