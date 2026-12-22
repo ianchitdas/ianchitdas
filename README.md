@@ -1,12 +1,18 @@
 ### About me
 
-I'm Anchit Das, a developer from  India. I build AI tools in public and share early demos, bugs, and fixes along the way.
+Programming first hooked me back in 8th standard. Before long, I was taking on freelance software projects for clients, picking up the habit of taking an idea from scratch and shipping it myself.
+
+Even after choosing biology for university, building stayed at the center of my routine. Between classes, I spent my hours wiring electronic circuits, training machine learning models, and putting together AI applications.
+
+In April 2026, while still in my junior year, I incorporated my first software company. That milestone pushed me to commit fully to software as my career, rather than keeping it on the sidelines.
+
+These days, my energy goes into backend engineering and the frontier of agentic AI and autonomous systems, figuring out how software can reason, act, and hold up under real-world complexity.
 
 ### Top projects
 
 | Project | What I built | Status | Link |
 | :--- | :--- | :--- | :--- |
-| Ollama Taskmaster | A task planner that runs AI models locally with Ollama. | `Shipped` | https://github.com/ianchitdas/Ollama-Taskmaster |
+| Jade |Jade is an AI-native desktop workspace that gives humans and AI agents a shared, persistent memory to collaborate without losing context. | `Shipped` | https://github.com/ianchitdas/jade |
 
 
 ### Skills
