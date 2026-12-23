@@ -3,7 +3,7 @@
   <img src="https://www.gitskins.com/api/section/pet-device?username=ianchitdas&mode=dark&v=2026-11-11" width="100%" alt="Anchit Das's code pet" />
 </picture>
 
-<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
+<sub>[My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.]</sub>
 
 ### About me
 
