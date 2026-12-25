@@ -2,7 +2,7 @@
 
 Programming first hooked me back in 8th standard. Before long, I was taking on freelance software projects for clients, picking up the habit of taking an idea from scratch and shipping it myself.
 
-Even after choosing biology for university, building stayed at the center of my routine. Between classes, I spent my hours wiring electronic circuits, training machine learning models, and putting together AI applications.
+I chose biology as my major in university but building stayed at the center of my routine. Between classes, I spent my hours wiring electronic circuits, training machine learning models, and putting together AI applications.
 
 In April 2026, while still in my junior year, I incorporated my first software company. That milestone pushed me to commit fully to software as my career, rather than keeping it on the sidelines.
 
