@@ -1,4 +1,4 @@
-### About me
+## About me
 
 Programming first hooked me back in 8th standard. Before long, I was taking on freelance software projects for clients, picking up the habit of taking an idea from scratch and shipping it myself.
 
@@ -8,14 +8,14 @@ In April 2026, while still in my junior year, I incorporated my first software c
 
 These days, my energy goes into backend engineering and the frontier of agentic AI and autonomous systems, figuring out how software can reason, act, and hold up under real-world complexity.
 
-### Top projects
+## Top projects
 
 | Project | What I built | Status | Link |
 | :--- | :--- | :--- | :--- |
 | Jade |Jade is an AI-native desktop workspace that gives humans and AI agents a shared, persistent memory to collaborate without losing context. | `Shipped` | https://github.com/ianchitdas/jade |
 
 
-### Skills
+## Skills
 ![Python](https://img.shields.io/badge/Python-101D34?style=for-the-badge&logo=python&logoColor=FFD455)
 ![TypeScript](https://img.shields.io/badge/TypeScript-101D34?style=for-the-badge&logo=typescript&logoColor=57ABFF)
 ![JavaScript](https://img.shields.io/badge/JavaScript-101D34?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
@@ -34,6 +34,6 @@ These days, my energy goes into backend engineering and the frontier of agentic 
 ![Clerk](https://img.shields.io/badge/Clerk-101D34?style=for-the-badge&logo=clerk&logoColor=9B8CFF)
 ![Docker](https://img.shields.io/badge/Docker-101D34?style=for-the-badge&logo=docker&logoColor=48ABFF)
 
-### Say hi
+## Say hi
 
 [![Follow on X](https://img.shields.io/badge/Follow%20on%20X-101D34?style=flat-square&logo=x&logoColor=FFFFFF)](https://x.com/itsanchitd) [![Connect on Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo)](https://linkedin.com/in/itsanchitdas) [![Email me](https://img.shields.io/badge/Email-101D34?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:itsanchitdas@gmail.com)
