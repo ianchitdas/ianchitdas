@@ -2,6 +2,13 @@
   <img src="./assets/goldenboy-hello-white.png" alt="Golden boy banner" width="100%">
 </p>
 
+## Top projects
+
+| Project | What I built | Status | Link |
+| :--- | :--- | :--- | :--- |
+| Jade |Jade is an AI-native desktop workspace that gives humans and AI agents a shared, persistent memory to collaborate without losing context. | `Shipped` | https://github.com/ianchitdas/jade |
+
+
 ## About me
 
 Programming first hooked me back in 8th standard. Before long, I was taking on freelance software projects for clients, picking up the habit of taking an idea from scratch and shipping it myself.
@@ -11,12 +18,6 @@ I chose biology as my major in university but building stayed at the center of m
 In April 2026, while still in my junior year, I incorporated my first software company. That milestone pushed me to commit fully to software as my career, rather than keeping it on the sidelines.
 
 These days, my energy goes into backend engineering and the frontier of agentic AI and autonomous systems, figuring out how software can reason, act, and hold up under real-world complexity.
-
-## Top projects
-
-| Project | What I built | Status | Link |
-| :--- | :--- | :--- | :--- |
-| Jade |Jade is an AI-native desktop workspace that gives humans and AI agents a shared, persistent memory to collaborate without losing context. | `Shipped` | https://github.com/ianchitdas/jade |
 
 
 ## Skills
