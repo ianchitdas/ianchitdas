@@ -1,6 +1,12 @@
-<p align="center">
-  <img src="./assets/goldenboy.png" alt="Golden boy banner" width="100%">
-</p>
+from PIL import Image, ImageDraw
+
+img = Image.open("assets/goldenboy.png").convert("RGBA")
+w, h = img.size
+mask = Image.new("L", (w * 4, h * 4), 0)  # 4x size for smooth edges
+ImageDraw.Draw(mask).rounded_rectangle((0, 0, w * 4, h * 4), radius=w * 4 // 30, fill=255)
+img.putalpha(mask.resize((w, h), Image.LANCZOS))
+img.save("assets/goldenboy-rounded.png")
+
 ##About me
 
 Programming first hooked me back in 8th standard. Before long, I was taking on freelance software projects for clients, picking up the habit of taking an idea from scratch and shipping it myself.
