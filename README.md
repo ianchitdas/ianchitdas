@@ -1,7 +1,7 @@
 <p align="center">
   <img src="./assets/goldenboy.png" alt="Golden boy banner" width="100%">
 </p>
-## About me
+##About me
 
 Programming first hooked me back in 8th standard. Before long, I was taking on freelance software projects for clients, picking up the habit of taking an idea from scratch and shipping it myself.
 
