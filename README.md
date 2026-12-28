@@ -1,11 +1,6 @@
-from PIL import Image, ImageDraw
-
-img = Image.open("assets/goldenboy.png").convert("RGBA")
-w, h = img.size
-mask = Image.new("L", (w * 4, h * 4), 0)  # 4x size for smooth edges
-ImageDraw.Draw(mask).rounded_rectangle((0, 0, w * 4, h * 4), radius=w * 4 // 30, fill=255)
-img.putalpha(mask.resize((w, h), Image.LANCZOS))
-img.save("assets/goldenboy-rounded.png")
+<p align="center">
+  <img src="./assets/goldenboynew.png" alt="Golden boy banner" width="100%">
+</p>
 
 ##About me
 
