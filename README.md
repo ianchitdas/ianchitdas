@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/goldenboynew.png" alt="Golden boy banner" width="100%">
+  <img src="./assets/goldenboy-hello-white.png" alt="Golden boy banner" width="100%">
 </p>
 
 ## About me
