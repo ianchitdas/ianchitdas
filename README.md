@@ -18,7 +18,7 @@ These days, my energy goes into backend engineering and the frontier of agentic 
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ianchitdas/jade">
-        <img src="./assets/Screenshot(353).png" alt="Screenshot of Jade" width="100%">
+        <img src="./jade.png" alt="Screenshot of Jade" width="100%">
       </a>
       <h3><a href="https://github.com/ianchitdas/jade">Jade</a></h3>
       <p>Jade is an AI-native desktop workspace that gives humans and AI agents a shared, persistent memory to collaborate without losing context.</p>
