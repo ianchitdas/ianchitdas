@@ -17,6 +17,7 @@ These days, my energy goes into backend engineering and the frontier of agentic 
 | Project | What I built | Status | Link |
 | :--- | :--- | :--- | :--- |
 | Jade |Jade is an AI-native desktop workspace that gives humans and AI agents a shared, persistent memory to collaborate without losing context. | `Shipped` | https://github.com/ianchitdas/jade |
+| Cadence | Cadence is a minimalist, local-first desktop calendar that lets you visualize and plan your entire year on a single screen. | `Adding Soon` | Adding Soon |
 
 ## Skills
 ![Python](https://img.shields.io/badge/Python-101D34?style=for-the-badge&logo=python&logoColor=FFD455)
