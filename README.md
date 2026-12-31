@@ -36,6 +36,7 @@ These days, my energy goes into backend engineering and the frontier of agentic 
 </table>
 
 ## Skills
+
 ![Python](https://img.shields.io/badge/Python-101D34?style=for-the-badge&logo=python&logoColor=FFD455)
 ![TypeScript](https://img.shields.io/badge/TypeScript-101D34?style=for-the-badge&logo=typescript&logoColor=57ABFF)
 ![JavaScript](https://img.shields.io/badge/JavaScript-101D34?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
