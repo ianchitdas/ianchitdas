@@ -10,7 +10,7 @@ I chose biology as my major in university but building stayed at the center of m
 
 In April 2026, while still in my junior year, I incorporated my first software company. That milestone pushed me to commit fully to software as my career, rather than keeping it on the sidelines.
 
-These days, my energy goes into backend engineering and the frontier of agentic AI and autonomous systems, figuring out how software can reason, act, and hold up under real-world complexity
+These days, my energy goes into backend engineering and the frontier of agentic AI and autonomous systems, figuring out how software can reason, act, and hold up under real-world complexity.
 
 ## Top projects
 
