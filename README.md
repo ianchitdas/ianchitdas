@@ -17,19 +17,19 @@ These days, my energy goes into backend engineering and the frontier of agentic 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ianchitdas/jade">
-        <img src="./jade.png" alt="Screenshot of Jade" width="100%">
-      </a>
-      <h3><a href="https://github.com/ianchitdas/jade">Jade</a></h3>
-      <p>Jade is an AI-native desktop workspace that gives humans and AI agents a shared, persistent memory to collaborate without losing context.</p>
-      <p><code>Shipped</code></p>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/ianchitdas/Cadence">
         <img src="./assets/home.png" alt="Screenshot of Cadence" width="100%">
       </a>
       <h3><a href="https://github.com/ianchitdas/Cadence">Cadence</a></h3>
       <p>Cadence is a minimalist, local-first desktop calendar that lets you visualize and plan your entire year on a single screen.</p>
+      <p><code>Shipped</code></p>
+    </td>
+          <td width="50%" valign="top">
+      <a href="https://github.com/ianchitdas/jade">
+        <img src="./jade.png" alt="Screenshot of Jade" width="100%">
+      </a>
+      <h3><a href="https://github.com/ianchitdas/jade">Jade</a></h3>
+      <p>Jade is an AI-native desktop workspace that gives humans and AI agents a shared, persistent memory to collaborate without losing context.</p>
       <p><code>Shipped</code></p>
     </td>
   </tr>
